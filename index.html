@@ -231,26 +231,27 @@
     .carousel-stack { display: flex; flex-direction: column; gap: 18px; }
 
     /* BLOCO 3 · PARA QUEM É (2x2 HORIZONTAL COMPACTO) */
-    .audience-sec { background: #DFECEF; border-top: 1px solid rgba(38,94,115,0.12); border-bottom: 1px solid rgba(38,94,115,0.12); }
+    .audience-sec { background: #DFECEF; border-top: 1px solid rgba(38,94,115,0.12); border-bottom: 1px solid rgba(38,94,115,0.12); padding: 36px 0; }
+    .audience-sec .sec-sub { margin-bottom: 18px; }
     .audience-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
+      gap: 10px;
       max-width: 880px;
       margin: 0 auto;
     }
-    @media (max-width: 680px) { .audience-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 680px) { .audience-grid { grid-template-columns: 1fr; gap: 8px; } }
     .audience-card {
       background: #FFFFFF;
       border: 1px solid rgba(27,40,56,0.08);
       border-left: 4px solid #265E73;
-      border-radius: 16px;
-      padding: 16px 18px;
+      border-radius: 12px;
+      padding: 10px 12px;
       text-align: left;
       display: flex;
-      align-items: flex-start;
-      gap: 14px;
-      box-shadow: 0 6px 18px rgba(27,40,56,0.06);
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 4px 12px rgba(27,40,56,0.05);
     }
     .audience-card:nth-child(1) { border-left-color: #265E73; }
     .audience-card:nth-child(1) .audience-icon { background: rgba(38,94,115,0.14); color: #265E73; }
@@ -261,24 +262,26 @@
     .audience-card:nth-child(4) { border-left-color: #6B5B95; }
     .audience-card:nth-child(4) .audience-icon { background: rgba(107,91,149,0.14); color: #6B5B95; }
     .audience-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
     }
+    .audience-icon svg { width: 16px; height: 16px; }
     .audience-card h3 {
-      font-size: 0.98rem;
+      font-size: 0.88rem;
       font-weight: 800;
       color: var(--green-deep);
-      margin-bottom: 6px;
+      line-height: 1.22;
+      margin-bottom: 2px;
     }
     .audience-card p {
-      font-size: 0.84rem;
+      font-size: 0.78rem;
       color: var(--muted);
-      line-height: 1.45;
+      line-height: 1.32;
     }
 
     /* BLOCO 4 · COMO FUNCIONA NA PRÁTICA (2 COLUNAS ESCURO) */
