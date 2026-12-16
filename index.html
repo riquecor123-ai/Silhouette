@@ -772,7 +772,7 @@
       <div class="hero-badges">
         <div class="hero-badge">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16C64F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg>
-          <span>Material digital para usar no celular, até sem internet depois de baixar</span>
+          <span>Material digital para usar no celular</span>
         </div>
         <div class="hero-badge">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16C64F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
@@ -1153,17 +1153,6 @@
     </div>
   </footer>
 
-  <!-- ==================== NOTIFICAÇÃO DE COMPRA ==================== -->
-  <div id="sale-toast" class="sale-toast" aria-live="polite" aria-atomic="true">
-    <div class="sale-toast-icon" aria-hidden="true">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-    </div>
-    <div>
-      <div id="sale-toast-name" class="sale-toast-name">Mariana Alves</div>
-      <div class="sale-toast-text">adquiriu os <span id="sale-toast-plan" class="sale-toast-plan">+80 Guias</span></div>
-    </div>
-  </div>
-
   <script>
     function scrollToOffer() {
       const el = document.getElementById("comprar-mapa-btn") || document.getElementById("ofertas");
@@ -1193,30 +1182,6 @@
     }
     function toggleFaq(i) { openFaq = openFaq === i ? null : i; renderFaq(); }
     renderFaq();
-
-    // Notificação de compra
-    (function () {
-      const buyers = [
-        { name: "Mariana Alves", plan: "+80 Guias" },
-        { name: "Lucas Ferreira", plan: "+80 Guias" },
-        { name: "Camila Souza", plan: "+80 Guias" },
-        { name: "Rafael Oliveira", plan: "+80 Guias" },
-        { name: "Juliana Santos", plan: "+80 Guias" },
-        { name: "Gabriel Costa", plan: "+80 Guias" }
-      ];
-      const toast = document.getElementById("sale-toast");
-      const nameEl = document.getElementById("sale-toast-name");
-      const planEl = document.getElementById("sale-toast-plan");
-      let idx = 0;
-      function showNext() {
-        const b = buyers[idx++ % buyers.length];
-        nameEl.textContent = b.name;
-        planEl.textContent = b.plan;
-        toast.classList.add("is-visible");
-        setTimeout(() => { toast.classList.remove("is-visible"); setTimeout(showNext, 10000); }, 4200);
-      }
-      setTimeout(showNext, 5000);
-    })();
   </script>
 </body>
 </html>
